@@ -1,0 +1,11 @@
+/build/
+/cmake-*/
+
+/.idea/*
+
+/.vscode/*
+!/.vscode/settings.json
+
+build-analysis/
+*.o
+*.s

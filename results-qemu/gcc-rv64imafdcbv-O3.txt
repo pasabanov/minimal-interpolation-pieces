@@ -1,0 +1,99 @@
+compiler=riscv64-linux-gnu-gcc
+optimization=O3
+march=rv64imafdcbv
+mabi=lp64d
+iterations=100000
+process_repeats=5
+qemu=qemu-riscv64
+sysroot=/usr/riscv64-linux-gnu
+
+===== RUN 1/5 =====
+iterations: 100000; warm-up rounds: 2; measured rounds: 7
+lagrange                          772.615 ns/call checksum= 2.511964126e+04
+barycentric_general               565.931 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_1          1362.787 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_2           847.373 ns/call checksum= 2.511964126e+04
+newton_differences               1244.569 ns/call checksum= 7.521865889e-01
+newton_coefficients                95.733 ns/call checksum= 4.489795918e-01
+moving_average                     41.994 ns/call checksum=-2.623906706e+03
+exponential_moving_average         87.571 ns/call checksum= 4.117118134e+03
+quadratic_spline_coefficients     178.884 ns/call checksum= 4.469387755e+00
+natural_cubic_spline_coefficients    335.222 ns/call checksum= 1.926760563e+01
+natural_cubic_spline_evaluation    124.743 ns/call checksum= 2.506215781e+04
+rvv_moving_average                117.648 ns/call checksum=-2.623906706e+03
+rvv_barycentric_cheb2            1033.398 ns/call checksum= 2.511964126e+04
+rvv_barycentric_weighted          466.527 ns/call checksum= 2.511964126e+04
+rvv_newton_differences           1258.707 ns/call checksum= 7.521865889e-01
+rvv_newton_coefficients           336.136 ns/call checksum= 4.489795918e-01
+===== RUN 2/5 =====
+iterations: 100000; warm-up rounds: 2; measured rounds: 7
+lagrange                          788.485 ns/call checksum= 2.511964126e+04
+barycentric_general               566.738 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_1          1358.366 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_2           846.084 ns/call checksum= 2.511964126e+04
+newton_differences               1238.518 ns/call checksum= 7.521865889e-01
+newton_coefficients                95.979 ns/call checksum= 4.489795918e-01
+moving_average                     46.845 ns/call checksum=-2.623906706e+03
+exponential_moving_average         87.542 ns/call checksum= 4.117118134e+03
+quadratic_spline_coefficients     180.680 ns/call checksum= 4.469387755e+00
+natural_cubic_spline_coefficients    335.073 ns/call checksum= 1.926760563e+01
+natural_cubic_spline_evaluation    125.028 ns/call checksum= 2.506215781e+04
+rvv_moving_average                117.936 ns/call checksum=-2.623906706e+03
+rvv_barycentric_cheb2            1018.131 ns/call checksum= 2.511964126e+04
+rvv_barycentric_weighted          466.802 ns/call checksum= 2.511964126e+04
+rvv_newton_differences           1243.266 ns/call checksum= 7.521865889e-01
+rvv_newton_coefficients           338.372 ns/call checksum= 4.489795918e-01
+===== RUN 3/5 =====
+iterations: 100000; warm-up rounds: 2; measured rounds: 7
+lagrange                          770.909 ns/call checksum= 2.511964126e+04
+barycentric_general               559.839 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_1          1336.510 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_2           837.722 ns/call checksum= 2.511964126e+04
+newton_differences               1236.184 ns/call checksum= 7.521865889e-01
+newton_coefficients                96.113 ns/call checksum= 4.489795918e-01
+moving_average                     46.834 ns/call checksum=-2.623906706e+03
+exponential_moving_average         87.550 ns/call checksum= 4.117118134e+03
+quadratic_spline_coefficients     180.891 ns/call checksum= 4.469387755e+00
+natural_cubic_spline_coefficients    327.760 ns/call checksum= 1.926760563e+01
+natural_cubic_spline_evaluation    124.892 ns/call checksum= 2.506215781e+04
+rvv_moving_average                117.439 ns/call checksum=-2.623906706e+03
+rvv_barycentric_cheb2            1032.071 ns/call checksum= 2.511964126e+04
+rvv_barycentric_weighted          467.793 ns/call checksum= 2.511964126e+04
+rvv_newton_differences           1248.804 ns/call checksum= 7.521865889e-01
+rvv_newton_coefficients           338.406 ns/call checksum= 4.489795918e-01
+===== RUN 4/5 =====
+iterations: 100000; warm-up rounds: 2; measured rounds: 7
+lagrange                          770.727 ns/call checksum= 2.511964126e+04
+barycentric_general               566.444 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_1          1360.251 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_2           861.019 ns/call checksum= 2.511964126e+04
+newton_differences               1291.194 ns/call checksum= 7.521865889e-01
+newton_coefficients                95.719 ns/call checksum= 4.489795918e-01
+moving_average                     46.764 ns/call checksum=-2.623906706e+03
+exponential_moving_average         87.573 ns/call checksum= 4.117118134e+03
+quadratic_spline_coefficients     181.111 ns/call checksum= 4.469387755e+00
+natural_cubic_spline_coefficients    337.659 ns/call checksum= 1.926760563e+01
+natural_cubic_spline_evaluation    124.317 ns/call checksum= 2.506215781e+04
+rvv_moving_average                120.929 ns/call checksum=-2.623906706e+03
+rvv_barycentric_cheb2            1036.795 ns/call checksum= 2.511964126e+04
+rvv_barycentric_weighted          481.029 ns/call checksum= 2.511964126e+04
+rvv_newton_differences           1304.698 ns/call checksum= 7.521865889e-01
+rvv_newton_coefficients           351.284 ns/call checksum= 4.489795918e-01
+===== RUN 5/5 =====
+iterations: 100000; warm-up rounds: 2; measured rounds: 7
+lagrange                          772.852 ns/call checksum= 2.511964126e+04
+barycentric_general               566.444 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_1          1391.042 ns/call checksum= 2.511964126e+04
+barycentric_chebyshev_2           884.856 ns/call checksum= 2.511964126e+04
+newton_differences               1293.998 ns/call checksum= 7.521865889e-01
+newton_coefficients                96.721 ns/call checksum= 4.489795918e-01
+moving_average                     46.938 ns/call checksum=-2.623906706e+03
+exponential_moving_average         87.644 ns/call checksum= 4.117118134e+03
+quadratic_spline_coefficients     179.253 ns/call checksum= 4.469387755e+00
+natural_cubic_spline_coefficients    335.394 ns/call checksum= 1.926760563e+01
+natural_cubic_spline_evaluation    124.925 ns/call checksum= 2.506215781e+04
+rvv_moving_average                121.875 ns/call checksum=-2.623906706e+03
+rvv_barycentric_cheb2            1069.534 ns/call checksum= 2.511964126e+04
+rvv_barycentric_weighted          484.599 ns/call checksum= 2.511964126e+04
+rvv_newton_differences           1323.200 ns/call checksum= 7.521865889e-01
+rvv_newton_coefficients           355.329 ns/call checksum= 4.489795918e-01
